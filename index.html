@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahma Hassan Ali — Software Engineer &amp; Frontend Developer</title>
+  <meta name="description" content="Portfolio of Rahma Hassan Ali, a Frontend Developer specializing in React.js, Next.js, TypeScript, bilingual RTL/LTR interfaces, and scalable web applications." />
+  <meta property="og:title" content="Rahma Hassan Ali — Frontend Developer Portfolio" />
+  <meta property="og:description" content="Software Engineer & Frontend Developer specializing in React.js, Next.js, TypeScript, and modern responsive web engineering." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070a10'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%23ff5c93'%3ERH%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Background Glow & Grid -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-orb ambient-orb--3"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="Rahma Hassan Ali Home">
+        <span class="brand-mark">RH</span>
+        <span class="brand-text">Rahma<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle Dark/Light Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Let's Talk</a>
+
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#resume" class="mobile-nav-link">Resume</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Frontend &amp; Software Engineering Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Rahma Hassan Ali</span>.<br />
+            <span class="typed-line">
+              <span id="typedRole" class="typed-text">React &amp; Next.js Specialist</span><span class="typed-cursor" aria-hidden="true">|</span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Software Engineer &amp; Frontend Developer specializing in <strong>React.js</strong>,
+            <strong>Next.js</strong>, and <strong>TypeScript</strong>. I design scalable component
+            architectures, bilingual RTL/LTR experiences, and seamless, production-ready web interfaces.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#resume" class="btn btn-secondary">
+              <span>View Resume</span>
+            </a>
+            <a href="https://github.com/Rahma11111" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value" data-count="5" data-suffix="+">5+</span>
+              <span class="metric-label">Shipped Web Platforms</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">EN / AR</span>
+              <span class="metric-label">Bilingual RTL &amp; LTR</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value" data-count="3.28" data-decimals="2" data-suffix=" / 4.0">3.28 / 4.0</span>
+              <span class="metric-label">B.Sc. Computer Science</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Showcase Card -->
+        <aside class="hero-card reveal" aria-label="Developer Profile Summary Card">
+          <div class="hero-showcase-frame">
+            <div class="profile-mini-header">
+              <div class="profile-avatar" aria-hidden="true">RH</div>
+              <div class="profile-mini-meta">
+                <strong>Rahma Hassan Ali</strong>
+                <span>Frontend Developer @ Misk</span>
+              </div>
+              <span class="mini-badge">Live Ready</span>
+            </div>
+
+            <div class="code-window">
+              <div class="code-window-bar">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="window-tabs" role="tablist" aria-label="Profile snippet tabs">
+                  <button class="window-tab active" type="button" data-tab="config" role="tab" aria-selected="true">rahma.config.ts</button>
+                  <button class="window-tab" type="button" data-tab="stack" role="tab" aria-selected="false">highlights.json</button>
+                </div>
+              </div>
+
+              <div class="live-terminal-bar" aria-live="polite">
+                <span class="term-prompt">$</span>
+                <span id="typedTerminal" class="term-text"></span><span class="term-caret" aria-hidden="true"></span>
+              </div>
+
+              <pre class="code-block" id="tabConfig"><code><span class="tok-kw">export const</span> <span class="tok-id">developer</span> = {
+  <span class="tok-prop">name</span>: <span class="tok-str">"Rahma Hassan Ali"</span>,
+  <span class="tok-prop">role</span>: <span class="tok-str">"Software Engineer | Frontend"</span>,
+  <span class="tok-prop">coreStack</span>: [
+    <span class="tok-str">"React.js"</span>,
+    <span class="tok-str">"Next.js (App Router)"</span>,
+    <span class="tok-str">"TypeScript"</span>,
+    <span class="tok-str">"Tailwind CSS 4"</span>,
+  ],
+  <span class="tok-prop">architecture</span>: [
+    <span class="tok-str">"Zustand &amp; React Query"</span>,
+    <span class="tok-str">"Bilingual RTL / LTR i18n"</span>,
+    <span class="tok-str">"RBAC &amp; Technical SEO"</span>,
+  ],
+  <span class="tok-prop">languages</span>: [<span class="tok-str">"Arabic"</span>, <span class="tok-str">"English"</span>],
+};</code></pre>
+
+              <pre class="code-block" id="tabStack" hidden><code>{
+  <span class="tok-prop">"experience"</span>: <span class="tok-str">"Misk Integrated Solutions"</span>,
+  <span class="tok-prop">"education"</span>: <span class="tok-str">"B.Sc. Computer Science (3.28 GPA)"</span>,
+  <span class="tok-prop">"productionDemos"</span>: [
+    <span class="tok-str">"new.misk.com.eg"</span>,
+    <span class="tok-str">"ryad.eng-prof.com"</span>,
+    <span class="tok-str">"gear-up-blond-six.vercel.app"</span>
+  ],
+  <span class="tok-prop">"availability"</span>: <span class="tok-id">true</span>
+}</code></pre>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Tech Strip -->
+      <div class="tech-marquee" aria-label="Core Technologies">
+        <div class="tech-marquee-track">
+          <span>React 19</span>
+          <span>Next.js App Router</span>
+          <span>TypeScript</span>
+          <span>Tailwind CSS 4</span>
+          <span>TanStack React Query</span>
+          <span>Zustand</span>
+          <span>Framer Motion</span>
+          <span>shadcn/ui</span>
+          <span>RTL / LTR i18n</span>
+          <span>Technical SEO</span>
+          <span>REST APIs</span>
+          <span>React 19</span>
+          <span>Next.js App Router</span>
+          <span>TypeScript</span>
+          <span>Tailwind CSS 4</span>
+          <span>TanStack React Query</span>
+          <span>Zustand</span>
+          <span>Framer Motion</span>
+          <span>shadcn/ui</span>
+          <span>RTL / LTR i18n</span>
+          <span>Technical SEO</span>
+          <span>REST APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-band" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Turning product ideas into clean, reliable web experiences</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card spotlight-card about-card reveal">
+            <h3>Profile</h3>
+            <p>
+              I'm a Frontend Developer specializing in <strong>React.js</strong>, <strong>Next.js</strong>,
+              and <strong>TypeScript</strong>, with hands-on experience building scalable, responsive,
+              and maintainable web applications.
+            </p>
+            <p>
+              I focus on component-based architecture, REST API integration, dynamic routing, and
+              bilingual English/Arabic application development with seamless RTL/LTR adaptation—translating
+              business requirements and Figma designs into fast, accessible, production-ready interfaces.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <span class="highlight-title">Architecture &amp; Type Safety</span>
+                <p>Modular React structures, strict TypeScript interfaces, and clean separation of client and server state.</p>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-title">Bilingual &amp; SEO Ready</span>
+                <p>Locale-based EN/AR routing, dynamic RTL/LTR layouts, localized metadata, XML sitemaps, and JSON-LD.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <div class="card spotlight-card reveal">
+              <div class="card-badge">Education</div>
+              <h3>B.Sc. in Computer Science</h3>
+              <p class="muted">South Valley University — Faculty of Computer Science</p>
+              <div class="meta-row">
+                <span>10/2022 – 06/2026</span>
+                <span>Qena, Egypt</span>
+              </div>
+              <div class="gpa-pill">Cumulative GPA: <strong>3.28 / 4.0</strong></div>
+            </div>
+
+            <div class="card spotlight-card reveal">
+              <div class="card-badge">Languages &amp; Soft Skills</div>
+              <div class="lang-list">
+                <div class="lang-item">
+                  <span>Arabic</span>
+                  <span class="tag">Native</span>
+                </div>
+                <div class="lang-item">
+                  <span>English</span>
+                  <span class="tag">Professional</span>
+                </div>
+              </div>
+              <div class="soft-skills">
+                <span class="chip">Communication</span>
+                <span class="chip">Problem-Solving</span>
+                <span class="chip">Team Collaboration</span>
+                <span class="chip">User-Centered Thinking</span>
+                <span class="chip">Quick Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section (12-column Bento Grid: 3 cards top row + 2 wide cards bottom row) -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Arsenal</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-desc">
+            A modern frontend engineering toolkit backed by computer science fundamentals and real-world production delivery.
+          </p>
+        </div>
+
+        <div class="skills-bento">
+          <article class="card spotlight-card skill-card skill-card--4 reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3>Languages</h3>
+            <p class="skill-desc">Strong foundation in typed web development and core computer science languages.</p>
+            <div class="tag-cloud">
+              <span class="tag">JavaScript (ES6+)</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Python</span>
+              <span class="tag">C</span>
+              <span class="tag">C++</span>
+            </div>
+          </article>
+
+          <article class="card spotlight-card skill-card skill-card--4 reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            </div>
+            <h3>Frontend &amp; State</h3>
+            <p class="skill-desc">Building modular SPAs, SSR/ISR applications, and predictable state pipelines.</p>
+            <div class="tag-cloud">
+              <span class="tag">React.js / React 19</span>
+              <span class="tag">Next.js (App Router)</span>
+              <span class="tag">TanStack React Query</span>
+              <span class="tag">TanStack Router</span>
+              <span class="tag">Zustand</span>
+              <span class="tag">Redux</span>
+              <span class="tag">Context API</span>
+            </div>
+          </article>
+
+          <article class="card spotlight-card skill-card skill-card--4 reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path></svg>
+            </div>
+            <h3>UI, Styling &amp; Motion</h3>
+            <p class="skill-desc">Responsive, accessible interfaces with polished motion and component primitives.</p>
+            <div class="tag-cloud">
+              <span class="tag">Tailwind CSS 4</span>
+              <span class="tag">Material UI (MUI)</span>
+              <span class="tag">Bootstrap 5</span>
+              <span class="tag">shadcn/ui</span>
+              <span class="tag">Radix UI</span>
+              <span class="tag">Framer Motion</span>
+              <span class="tag">Responsive Design</span>
+            </div>
+          </article>
+
+          <article class="card spotlight-card skill-card skill-card--6 reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"></path></svg>
+            </div>
+            <h3>Frontend Engineering</h3>
+            <p class="skill-desc">Production-ready practices across routing, internationalization, security, and performance.</p>
+            <div class="tag-cloud">
+              <span class="tag">Component Architecture</span>
+              <span class="tag">REST API Integration</span>
+              <span class="tag">Dynamic Routing &amp; RBAC</span>
+              <span class="tag">RTL / LTR &amp; i18n</span>
+              <span class="tag">Technical SEO</span>
+              <span class="tag">Performance Optimization</span>
+              <span class="tag">Cross-Browser Compatibility</span>
+              <span class="tag">Debugging</span>
+            </div>
+          </article>
+
+          <article class="card spotlight-card skill-card skill-card--6 reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+            </div>
+            <h3>Forms, Editors &amp; Tooling</h3>
+            <p class="skill-desc">Daily developer workflow tools for collaboration, API testing, rich content, and UI design handoff.</p>
+            <div class="tag-cloud">
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">Postman</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Figma</span>
+              <span class="tag">Notion</span>
+              <span class="tag">Tiptap Rich Editor</span>
+              <span class="tag">react-hook-form &amp; Zod</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-band" id="projects">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <span class="section-eyebrow">03 / Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">
+              Production platforms, corporate websites, CMS solutions, and AI-powered web applications.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (5)</button>
+            <button class="filter-btn" data-filter="production" role="tab" aria-selected="false">Corporate &amp; SaaS</button>
+            <button class="filter-btn" data-filter="platform" role="tab" aria-selected="false">Full-Stack &amp; AI</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Featured Project 1 (Spans 2 columns on desktop when "All" is active) -->
+          <article class="card spotlight-card project-card project-card--featured reveal" data-category="production">
+            <div class="project-featured-body">
+              <div class="project-top">
+                <span class="project-index">01 &bull; Featured</span>
+                <span class="project-period">08/2026 – 10/2026</span>
+              </div>
+              <h3 class="project-title">Misk Integration Dashboard</h3>
+              <p class="project-role-line">Frontend Developer &bull; Enterprise IT Services Platform</p>
+              <p class="project-summary">
+                Dual-portal (client &amp; admin) IT services platform featuring CRM, support ticketing,
+                invoicing, payments, and email marketing modules with bilingual EN/AR RTL/LTR support.
+              </p>
+              <ul class="project-points">
+                <li>Implemented RBAC, middleware route protection, OTP verification, and password recovery.</li>
+                <li>Architected feature-based modules using Zustand for client state and TanStack React Query for server state.</li>
+              </ul>
+              <div class="tag-cloud">
+                <span class="tag">Next.js App Router</span>
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">Zustand</span>
+                <span class="tag">React Query</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-sm btn-primary project-details-btn" type="button" data-project="misk-dashboard">
+                  <span>View Architecture</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-preview">
+              <div class="preview-browser preview-browser--media">
+                <div class="preview-bar">
+                  <span></span><span></span><span></span>
+                  <div class="preview-url">portal.misk.com.eg / dashboard</div>
+                </div>
+                <button type="button" class="shot-zoom-btn project-details-btn" data-project="misk-dashboard" aria-label="Preview Misk Integration Dashboard screenshot">
+                  <img src="assets/misk-dashboard.jpg" alt="Misk Integration Dashboard UI showing revenue report, services overview, and customer metrics" loading="lazy" />
+                  <span class="shot-overlay-hint">Inspect Project &rarr;</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card spotlight-card project-card reveal" data-category="production">
+            <div class="project-shot">
+              <div class="preview-bar">
+                <span></span><span></span><span></span>
+                <div class="preview-url">new.misk.com.eg</div>
+                <span class="banner-badge">02 &bull; Live</span>
+              </div>
+              <button type="button" class="shot-zoom-btn project-details-btn" data-project="misk-website" aria-label="Preview Misk Corporate Website screenshot">
+                <img src="assets/misk-website.jpg" alt="Misk Corporate Website homepage hero with bilingual toggle and metrics" loading="lazy" />
+              </button>
+            </div>
+            <div class="project-top">
+              <span class="project-period">06/2026 – 08/2026</span>
+              <span class="project-role">Frontend Developer</span>
+            </div>
+            <h3 class="project-title">Misk Corporate Website</h3>
+            <p class="project-summary">
+              Bilingual corporate website built with Next.js App Router and REST API integration to
+              render dynamic project, blog, and career pages with full Arabic/English RTL/LTR adaptation.
+            </p>
+            <ul class="project-points">
+              <li>Engineered shared i18n utilities with automatic RTL/LTR layout switching.</li>
+              <li>Configured technical SEO: localized metadata, dynamic XML sitemaps, and robots.txt.</li>
+            </ul>
+            <div class="tag-cloud">
+              <span class="tag">Next.js</span>
+              <span class="tag">React 19</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Tailwind CSS 4</span>
+              <span class="tag">Bootstrap 5</span>
+              <span class="tag">Framer Motion</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://new.misk.com.eg/" target="_blank" rel="noopener noreferrer" class="link-btn">
+                Live Demo
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <button class="link-btn muted-link project-details-btn" type="button" data-project="misk-website">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card spotlight-card project-card reveal" data-category="production">
+            <div class="project-shot">
+              <div class="preview-bar">
+                <span></span><span></span><span></span>
+                <div class="preview-url">ryad.eng-prof.com</div>
+                <span class="banner-badge">03 &bull; Blog + CMS</span>
+              </div>
+              <button type="button" class="shot-zoom-btn project-details-btn" data-project="portfolio-cms" aria-label="Preview Personal Portfolio and Blog CMS screenshot">
+                <img src="assets/personal-blog.jpg" alt="Personal Portfolio and Consulting Platform dark mode hero interface" loading="lazy" />
+              </button>
+            </div>
+            <div class="project-top">
+              <span class="project-period">01/2026 – 02/2026</span>
+              <span class="project-role">Frontend &amp; CMS</span>
+            </div>
+            <h3 class="project-title">Personal Portfolio Platform (Website + CMS)</h3>
+            <p class="project-summary">
+              End-to-end bilingual consulting &amp; portfolio platform paired with a secure admin CMS,
+              ISR API-driven blog, Tiptap rich-text editor, and "Let's Talk" booking with online payment.
+            </p>
+            <ul class="project-points">
+              <li>Built admin dashboard with live KPI stats, CRUD workflows, consultation inbox, and newsletter manager.</li>
+              <li>Added JSON-LD, OpenGraph, dynamic sitemaps, light/dark themes, and static export for cPanel.</li>
+            </ul>
+            <div class="tag-cloud">
+              <span class="tag">Next.js</span>
+              <span class="tag">TanStack Start</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">shadcn/ui</span>
+              <span class="tag">Tiptap</span>
+              <span class="tag">Zod</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://ryad.eng-prof.com/" target="_blank" rel="noopener noreferrer" class="link-btn">
+                Live Demo
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <button class="link-btn muted-link project-details-btn" type="button" data-project="portfolio-cms">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card spotlight-card project-card reveal" data-category="platform">
+            <div class="project-shot">
+              <div class="preview-bar">
+                <span></span><span></span><span></span>
+                <div class="preview-url">gear-up-blond-six.vercel.app</div>
+                <span class="banner-badge">04 &bull; AI Platform</span>
+              </div>
+              <button type="button" class="shot-zoom-btn project-details-btn" data-project="gearup" aria-label="Preview GearUp AI Car Maintenance Platform screenshot">
+                <img src="assets/gearup.jpg" alt="GearUp AI-powered car maintenance platform Arabic RTL hero interface" loading="lazy" />
+              </button>
+            </div>
+            <div class="project-top">
+              <span class="project-period">10/2025 – 05/2026</span>
+              <span class="project-role">Graduation Project</span>
+            </div>
+            <h3 class="project-title">GearUp – AI-Powered Car Maintenance Platform</h3>
+            <p class="project-summary">
+              Comprehensive vehicle maintenance platform enabling car owners to book appointments,
+              locate mechanics, order spare parts, and diagnose car issues via an AI chatbot.
+            </p>
+            <ul class="project-points">
+              <li>Built role-based interactive dashboards and multimodal AI diagnostic chatbot (text &amp; images).</li>
+              <li>Collaborated across frontend and .NET backend teams using Git/GitHub PR workflows.</li>
+            </ul>
+            <div class="tag-cloud">
+              <span class="tag">React</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">.NET</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Git/GitHub</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://gear-up-blond-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-btn">
+                Live Demo
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <button class="link-btn muted-link project-details-btn" type="button" data-project="gearup">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="card spotlight-card project-card reveal" data-category="platform">
+            <div class="project-shot">
+              <div class="preview-bar">
+                <span></span><span></span><span></span>
+                <div class="preview-url">github.com / pharmaLinkProject2</div>
+                <span class="banner-badge">05 &bull; Open Source</span>
+              </div>
+              <button type="button" class="shot-zoom-btn project-details-btn" data-project="pharmalink" aria-label="Preview PharmaLink screenshot">
+                <img src="assets/pharmalink.jpg" alt="PharmaLink Pharmaceutical Supply Platform Sign In and Pharmacy interface" loading="lazy" />
+              </button>
+            </div>
+            <div class="project-top">
+              <span class="project-period">01/2025 – 05/2025</span>
+              <span class="project-role">Frontend Developer</span>
+            </div>
+            <h3 class="project-title">PharmaLink – Pharmaceutical Supply Platform</h3>
+            <p class="project-summary">
+              Web platform empowering pharmacies to search, filter, and order medications seamlessly
+              through responsive order-management dashboards and timely notifications.
+            </p>
+            <ul class="project-points">
+              <li>Developed responsive pharmacy order dashboards with real-time status notifications.</li>
+              <li>Created reusable, maintainable UI components aligned with UX/UI best practices.</li>
+            </ul>
+            <div class="tag-cloud">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">.NET</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">REST APIs</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/Rahma11111/pharmaLinkProject2" target="_blank" rel="noopener noreferrer" class="link-btn">
+                Source Code
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <button class="link-btn muted-link project-details-btn" type="button" data-project="pharmalink">
+                Details
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Resume Section -->
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="section-header resume-header reveal">
+          <div>
+            <span class="section-eyebrow">04 / Experience &amp; Credentials</span>
+            <h2 class="section-title">Resume</h2>
+          </div>
+          <button class="btn btn-secondary" id="printResumeBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9V2h12v7"></path>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect width="12" height="8" x="6" y="14"></rect>
+            </svg>
+            <span>Print / Save as PDF</span>
+          </button>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item card spotlight-card reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-meta">
+              <span class="timeline-badge">Professional Experience</span>
+              <span class="timeline-date">02/2026 – 10/2026 &bull; Red Sea, Egypt</span>
+            </div>
+            <h3>Frontend Developer @ Misk Integrated Solutions</h3>
+            <ul class="resume-list">
+              <li>Developed reusable React components and modular page structures with Next.js and TypeScript, keeping the codebase consistent and speeding up feature delivery.</li>
+              <li>Integrated frontend components with backend REST APIs, handling data retrieval, response mapping, and dynamic content rendering.</li>
+              <li>Implemented asynchronous data fetching with loading and error states to improve data handling and user experience.</li>
+              <li>Applied TypeScript interfaces to API responses and component props, improving type safety and reducing integration errors.</li>
+              <li>Built responsive layouts with Tailwind CSS and Bootstrap, and UI animations with Framer Motion.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item card spotlight-card reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-meta">
+              <span class="timeline-badge timeline-badge--edu">Education</span>
+              <span class="timeline-date">10/2022 – 06/2026 &bull; Qena, Egypt</span>
+            </div>
+            <h3>Bachelor of Science in Computer Science</h3>
+            <p class="muted">South Valley University, Faculty of Computer Science</p>
+            <p class="resume-gpa">Cumulative GPA: <strong>3.28 / 4.0</strong></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-band" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Get In Touch</span>
+          <h2 class="section-title">Let's build something great together</h2>
+          <p class="section-desc">
+            Open to frontend engineering roles, freelance projects, and product collaborations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="card spotlight-card contact-info-card">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-row">
+                <a href="mailto:rwrwhsn11@gmail.com" class="contact-link">rwrwhsn11@gmail.com</a>
+                <button class="copy-btn" type="button" data-copy="rwrwhsn11@gmail.com" aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+
+            <div class="card spotlight-card contact-info-card">
+              <span class="contact-label">Phone</span>
+              <div class="contact-value-row">
+                <a href="tel:01096639622" class="contact-link">01096639622</a>
+                <button class="copy-btn" type="button" data-copy="01096639622" aria-label="Copy phone number">Copy</button>
+              </div>
+            </div>
+
+            <div class="card spotlight-card contact-info-card">
+              <span class="contact-label">Location</span>
+              <p class="contact-static">Egypt</p>
+            </div>
+
+            <div class="card spotlight-card contact-info-card">
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/Rahma11111" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/Rahma11111</a>
+            </div>
+          </div>
+
+          <form class="card spotlight-card contact-form reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="Jane Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="senderEmail">Email Address</label>
+                <input type="email" id="senderEmail" name="email" placeholder="jane@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="messageSubject">Subject</label>
+              <input type="text" id="messageSubject" name="subject" placeholder="Frontend Developer Opportunity" required />
+            </div>
+            <div class="form-group">
+              <label for="messageBody">Message</label>
+              <textarea id="messageBody" name="message" rows="4" placeholder="Tell me about your project or role..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+            </button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Rahma Hassan Ali. Crafted with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">&times;</button>
+      <span class="project-period" id="modalPeriod"></span>
+      <h3 id="modalTitle"></h3>
+      <p class="muted" id="modalRole"></p>
+      <div class="modal-media" id="modalMedia" hidden></div>
+      <p id="modalSummary"></p>
+      <ul class="resume-list" id="modalPoints"></ul>
+      <div class="tag-cloud" id="modalTags"></div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
